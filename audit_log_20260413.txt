@@ -1,0 +1,12 @@
+2026-04-13 12:08:02,118 | INFO | === Audit Session Started ===
+2026-04-13 12:08:02,118 | INFO | Audit initiated for target: 10.63.21.239
+2026-04-13 12:08:07,868 | INFO | Scan complete. Open ports found: 0
+2026-04-13 12:08:07,872 | INFO | Risk analysis and baseline comparison complete.
+2026-04-13 12:08:07,872 | INFO | Overall Risk Rating: LOW (0%)
+2026-04-13 12:08:07,875 | INFO | Reports exported. Audit session complete.
+2026-04-13 12:09:41,394 | INFO | === Audit Session Started ===
+2026-04-13 12:09:41,394 | INFO | Audit initiated for target: 10.228.238.239
+2026-04-13 12:09:48,638 | INFO | Scan complete. Open ports found: 4
+2026-04-13 12:09:48,639 | INFO | Risk analysis and baseline comparison complete.
+2026-04-13 12:09:48,639 | INFO | Overall Risk Rating: CRITICAL (100%)
+2026-04-13 12:09:48,641 | INFO | Reports exported. Audit session complete.

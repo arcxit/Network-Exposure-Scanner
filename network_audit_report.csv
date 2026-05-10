@@ -1,0 +1,5 @@
+host,port,protocol,state,service,version,baseline_status,risk_level,risk_score,reason,remediation
+10.228.238.239,135,tcp,open,msrpc,,Deviation - Not in Baseline,High,3,Windows RPC can be exploited remotely,Block port 135 on firewall if not required.
+10.228.238.239,139,tcp,open,netbios-ssn,,Deviation - Not in Baseline,High,3,Net BIOS exposes Windows file sharing,Disable Net BIOS over TCP/IP in adapter settings.
+10.228.238.239,445,tcp,open,microsoft-ds,,Deviation - Not in Baseline,High,3,SMB port exploited by WannaCry ransomware,Block SMB externally. Apply MS17-010 patch.
+10.228.238.239,3306,tcp,open,mysql,,Deviation - Not in Baseline,High,3,MySQL exposed & risk of unauthorized DB access,Bind MySQL to 127.0.0.1 in my.cnf. Never expose DB ports.
